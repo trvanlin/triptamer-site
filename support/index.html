@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Trip Tamer Support</title>
+<meta name="description" content="Help and contact for the Trip Tamer iPhone app.">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<!-- No external fonts, scripts or trackers: this site loads nothing from anywhere else. -->
+<style>
+  :root {
+    --bg: #ffffff; --text: #111827; --muted: #4b5563; --faint: #6b7280;
+    --border: #e5e7eb; --surface: #f9fafb; --accent: #2563eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0f17; --text: #f3f4f6; --muted: #c4c9d2; --faint: #9ca3af;
+      --border: #1f2937; --surface: #111827; --accent: #3b82f6;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 22px 72px; }
+  .app { font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
+  h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.5px; margin: 0 0 8px; }
+  .updated { color: var(--faint); font-size: 15px; margin: 0 0 28px; }
+  h2 { font-size: 21px; margin: 40px 0 10px; letter-spacing: -0.2px; }
+  p, li { color: var(--muted); }
+  p { margin: 0 0 14px; }
+  strong { color: var(--text); }
+  ul { padding-left: 22px; margin: 0 0 14px; }
+  li { margin-bottom: 6px; }
+  .summary { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px 6px; margin: 0 0 8px; }
+  .summary h2 { margin-top: 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--faint); font-size: 14px; }
+
+  nav.site { display: flex; gap: 18px; flex-wrap: wrap; font-size: 15px; }
+  nav.site a { color: var(--faint); text-decoration: none; }
+  nav.site a:hover, nav.site a[aria-current] { color: var(--accent); }
+  .hero { text-align: center; padding-top: 24px; }
+  .hero img { width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
+  .hero h1 { font-size: 44px; margin: 22px 0 4px; }
+  .tagline { font-size: 20px; color: var(--muted); margin: 0 0 26px; }
+  .soon { display: inline-block; padding: 12px 22px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-weight: 600; }
+  .features { margin-top: 40px; }
+  .features h2 { font-size: 19px; margin: 28px 0 6px; }
+  .q { font-weight: 600; color: var(--text); margin: 24px 0 4px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="app"><a href="../" style="text-decoration:none">Trip Tamer</a> for iPhone</p>
+  <h1>Support</h1>
+  <p>Something not working, or an idea? Email <a href="mailto:vlsales@me.com">vlsales@me.com</a>. A screenshot helps. Please don't send card numbers or passwords.</p>
+
+  <h2>Common questions</h2>
+
+  <p class="q">How do I unlock or restore Premium?</p>
+  <p>Open Settings in the app (the gear), then Premium. Unlock Premium buys it once; Restore Purchases brings it back on a new phone or after reinstalling. Family Sharing is on, so people in your family group get it too.</p>
+
+  <p class="q">Do my trips sync to my other devices?</p>
+  <p>Yes, through your own iCloud, when you're signed in to iCloud on each device. It can take a minute the first time on a new device.</p>
+
+  <p class="q">Reading a confirmation didn't find anything.</p>
+  <p>Paste the whole confirmation, including the dates and booking code. For a PDF in Mail, open it, tap Share, then Trip Tamer. You can always add the booking by hand with the + button. Without Premium you have 10 free tries; with Premium, up to 25 a day.</p>
+
+  <p class="q">How do I delete my data?</p>
+  <p>Delete a trip in the app and it's removed from your device and your iCloud. Deleting the app removes the copy on that phone only, so delete trips in the app first if you want them gone everywhere.</p>
+
+  <p class="q">Where's the privacy policy?</p>
+  <p><a href="../privacy/">Right here</a>. The short version: no account, no ads, no tracking, and your trips stay in your own iCloud.</p>
+
+  <footer><nav class="site"><a href="../">Home</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../support/" aria-current="page">Support</a></nav><p style="margin-top:12px">Trip Tamer for iPhone</p></footer>
+</main>
+</body>
+</html>
