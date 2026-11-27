@@ -51,6 +51,14 @@
   .soon { display: inline-block; padding: 12px 22px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-weight: 600; }
   .features { margin-top: 40px; }
   .features h2 { font-size: 19px; margin: 28px 0 6px; }
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0 6px; }
+  @media (max-width: 560px) { .plans { grid-template-columns: 1fr; } }
+  .plan { border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px 4px; background: var(--surface); }
+  .plan h3 { margin: 0 0 2px; font-size: 18px; }
+  .plan .sub { margin: 0 0 10px; font-size: 14px; color: var(--faint); }
+  .plan ul { padding-left: 20px; }
+  .plan li { font-size: 15px; }
+  .plan.premium { border-color: var(--accent); }
   .q { font-weight: 600; color: var(--text); margin: 24px 0 4px; }
 </style>
 </head>
@@ -74,10 +82,32 @@
     <p>Times, terminals, gates, seats and confirmation codes, day by day. Open an address in Maps, or the airline or hotel, with one tap.</p>
 
     <h2>Your travel, by the numbers</h2>
-    <p>Miles flown, flights, hotel nights, top routes, airlines and aircraft. Fill in the 50 states and the countries you've been to.</p>
+    <p>See your miles flown, flights, trips, hotel nights, states and countries. With Premium, dig into top routes, airlines, aircraft and miles by year, filter by year or trip type, and fill in the 50 states and countries you've been to.</p>
 
     <h2>Free, with one optional unlock</h2>
-    <p>Adding trips by hand, iCloud sync, sharing and your Stats totals are free. A one-time Premium purchase, with no subscription, adds more confirmation reading and your full Stats.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="sub">Always</p>
+        <ul>
+          <li>Add as many trips as you like by hand</li>
+          <li>iCloud sync across your devices</li>
+          <li>Share a trip</li>
+          <li>Accent colors, light and dark</li>
+          <li>Stats totals: miles, flights, trips, hotel nights, states and countries</li>
+          <li>10 free tries at reading a confirmation</li>
+        </ul>
+      </div>
+      <div class="plan premium">
+        <h3>Premium</h3>
+        <p class="sub">One-time purchase. No subscription. Family Sharing on.</p>
+        <ul>
+          <li>Read confirmations: paste an email, a PDF or screenshots, up to 25 a day</li>
+          <li>Full Stats: routes, airlines, aircraft, miles by year and filters</li>
+          <li>Fill in your states and countries by hand</li>
+        </ul>
+      </div>
+    </div>
   </div>
 
   <footer><nav class="site"><a href="" aria-current="page">Home</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="support/">Support</a></nav><p style="margin-top:12px">Trip Tamer for iPhone</p></footer>
