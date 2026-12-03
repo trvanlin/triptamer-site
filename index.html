@@ -53,6 +53,9 @@
   .download:hover { filter: brightness(1.08); }
   .soon { display: inline-block; padding: 12px 22px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-weight: 600; }
   .features { margin-top: 40px; }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 28px 0 8px; }
+  .shots img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--border); }
+  @media (max-width: 560px) { .shots { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 68%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; } .shots img { scroll-snap-align: center; } }
   .features h2 { font-size: 19px; margin: 28px 0 6px; }
   .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0 6px; }
   @media (max-width: 560px) { .plans { grid-template-columns: 1fr; } }
@@ -78,8 +81,14 @@
   <div class="features">
     <p>Every trip in one clean timeline: your flights, hotels, rental cars, restaurant bookings and plans, lined up by day. No account, no ads, no tracking. Your trips live on your iPhone and in your own iCloud.</p>
 
+    <div class="shots">
+      <img src="shots/timeline.jpg" width="600" height="1304" alt="A trip's flights, hotel and plans listed day by day. Caption: Every booking in its place.">
+      <img src="shots/trips.jpg" width="600" height="1304" alt="The list of upcoming trips. Caption: Your trips at your fingertips.">
+      <img src="shots/themes.jpg" width="600" height="1304" alt="One trip shown in three color themes, a Premium feature. Caption: Your trips, your colors.">
+    </div>
+
     <h2>Add a trip your way</h2>
-    <p>Type it in, or paste a booking email, open a PDF from Mail, or pick screenshots. Trip Tamer shows you what it found before anything is saved.</p>
+    <p>Type it in, or paste a booking email, pick a PDF or screenshots, or share them from Photos, Files or Mail. Trip Tamer shows you what it found before anything is saved.</p>
 
     <h2>See the whole day</h2>
     <p>Times, terminals, gates, seats and confirmation codes, day by day. Open an address in Maps, or the airline or hotel, with one tap. Trip Tamer shows your trips as booked, straight from your confirmations. It doesn't track live flight status or delays.</p>
@@ -96,7 +105,7 @@
           <li>Add as many trips as you like by hand</li>
           <li>iCloud sync across your devices</li>
           <li>Share a trip</li>
-          <li>Accent colors, in light or dark mode</li>
+          <li>The Classic theme and every accent color, in light or dark mode</li>
           <li>Stats totals: miles flown, flights, trips and hotel nights</li>
           <li>10 free tries at reading a confirmation</li>
         </ul>
@@ -108,6 +117,7 @@
           <li>Read confirmations: paste an email, a PDF or screenshots, up to 50 a day</li>
           <li>Full Stats: routes, airlines, aircraft, miles by year and filters</li>
           <li>Every state and country you've visited, filled in by hand where your trips don't show them</li>
+          <li>Seven themes: Cobalt, Lagoon, Indigo, Orchid, Rose, Sunset and Evergreen</li>
         </ul>
       </div>
     </div>
