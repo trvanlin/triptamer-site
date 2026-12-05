@@ -53,6 +53,7 @@
   .download:hover { filter: brightness(1.08); }
   .soon { display: inline-block; padding: 12px 22px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-weight: 600; }
   .features { margin-top: 40px; }
+  .demo { display: block; width: 100%; max-width: 300px; height: auto; margin: 28px auto 0; border-radius: 22px; border: 1px solid var(--border); }
   .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 28px 0 8px; }
   .shots img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--border); }
   @media (max-width: 560px) { .shots { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 68%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; } .shots img { scroll-snap-align: center; } }
@@ -80,6 +81,11 @@
 
   <div class="features">
     <p>Every trip in one clean timeline: your flights, hotels, rental cars, restaurant bookings and plans, lined up by day. No account, no ads, no tracking. Your trips live on your iPhone and in your own iCloud.</p>
+
+    <video class="demo" controls muted playsinline preload="none" poster="video/poster.jpg" width="590" height="1280" aria-label="23-second video: a booking screenshot is shared to Trip Tamer, the bookings it found are checked, and the trip appears day by day.">
+      <source src="video/triptamer.mp4" type="video/mp4">
+      <a href="video/triptamer.mp4">Watch the 23-second video</a>
+    </video>
 
     <div class="shots">
       <img src="shots/timeline.jpg" width="600" height="1304" alt="A trip's flights, hotel and plans listed day by day. Caption: Every booking in its place.">
